@@ -19,9 +19,9 @@ const ASSETS = {
     { src: "D:/web valentino/foto/photo_2026-02-14_15-55-37.png"},
   ],
   tickets: {
-    bouquet: 'foto/bouquet.png',
-    museum: 'foto/Jakarta Museum Tour.png',
-    anything: 'foto/free.png',
+    bouquet: "./foto/bouquet.png",
+    museum: "./foto/Jakarta Museum Tour.png",
+    anything: "./foto/free.png",
   },
 };
 
@@ -786,5 +786,6 @@ function setSvgPivotTransform(el, px, py, deg, tx = 0) {
 // INIT
 // =========================
 render();
+
 
 
