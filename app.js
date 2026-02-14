@@ -11,12 +11,12 @@ const ASSETS = {
     "https://tenor.com/view/cat-sneaky-hide-peek-gif-16979111.gif", // 5 - super drama
   ],
   memories: [
-    { src: "D:/web valentino/foto/3134244786_83419372972910_1769615303685.png"},
-    { src: "D:/web valentino/foto/3134244786_18649596490_1763303139705.png"},
-    { src: "D:/web valentino/foto/3134244786_122165169258616_1759419670207.png"},
-    { src: "D:/web valentino/foto/photo_2025-12-11_20-17-31.png"},
-    { src: "D:/web valentino/foto/photo_2025-12-30_00-09-53.png"},
-    { src: "D:/web valentino/foto/photo_2026-02-14_15-55-37.png"},
+    { src: "./foto/3134244786_83419372972910_1769615303685.png"},
+    { src: "./foto/3134244786_18649596490_1763303139705.png"},
+    { src: "./foto/3134244786_122165169258616_1759419670207.png"},
+    { src: "./foto/photo_2025-12-11_20-17-31.png"},
+    { src: "./foto/photo_2025-12-30_00-09-53.png"},
+    { src: "./foto/photo_2026-02-14_15-55-37.png"},
   ],
   tickets: {
     bouquet: "./foto/bouquet.png",
@@ -786,6 +786,7 @@ function setSvgPivotTransform(el, px, py, deg, tx = 0) {
 // INIT
 // =========================
 render();
+
 
 
 
